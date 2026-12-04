@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/lakshanashreee"><img src="https://img.shields.io/github/followers/lakshanashreee?label=Follow&style=social" alt="GitHub Followers" /></a>
   <a href="https://www.linkedin.com/in/lakshanashree"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/lakshanashreee"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/Lakshana_Shree_S"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:lakshanalakshu2408@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -106,8 +106,8 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshanashreee&layout=compact&theme=radical&hide_border=true" width="48%" alt="Top Languages" />
-  <a href="https://leetcode.com/lakshanashreee">
-    <img src="https://leetcard.jacoblin.cool/lakshanashreee?theme=radical" width="48%" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/Lakshana_Shree_S">
+    <img src="https://leetcard.jacoblin.cool/Lakshana_Shree_S?theme=radical" width="48%" alt="LeetCode Stats" />
   </a>
 </p>
 
@@ -122,7 +122,7 @@
 <p align="center">
   <a href="https://github.com/lakshanashreee"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/lakshanashree"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/lakshanashreee"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/Lakshana_Shree_S"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:lakshanalakshu2408@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
